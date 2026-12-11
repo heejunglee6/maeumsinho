@@ -84,7 +84,7 @@
     mTitle.textContent = titleEl ? titleEl.textContent.trim() : '';
     mAuthor.textContent = authorEl ? authorEl.textContent.trim() + ' 지음' : '';
 
-    mPrice.innerHTML = '정가 7,000원 <span class="was">교보·예스24 쿠폰가 6,300원</span>';
+    mPrice.innerHTML = '정가 7,000원 <span class="note">교보·예스24 쿠폰가 6,300원</span>';
 
     if (links[0]) mKyobo.href = links[0].href;
     if (links[1]) mYes24.href = links[1].href;
