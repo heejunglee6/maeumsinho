@@ -1,7 +1,14 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head><meta charset="utf-8"><title>mobile preview</title>
-<style>html,body{margin:0;padding:0;background:#DCD6C8}iframe{border:0;display:block;width:390px;height:900px;background:#fff}</style>
+<style>
+html,body{margin:0;padding:0;background:#DCD6C8}
+.frame{width:390px;height:900px;overflow:hidden;position:relative}
+.frame iframe{border:0;display:block;width:390px;height:3200px;background:#fff}
+#b{margin-top:-1250px}
+</style>
 </head>
-<body><iframe src="./index.html?v=6#books" title="mobile"></iframe></body>
+<body>
+<div class="frame"><iframe id="b" src="./index.html?v=6" title="mobile books"></iframe></div>
+</body>
 </html>
