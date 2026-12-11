@@ -354,7 +354,7 @@ section[id]{scroll-margin-top:96px}
 .modal-author{margin-top:8px;font-size:13.5px;color:var(--muted)}
 .modal-price{margin-top:16px;font-size:13.5px;color:var(--forest);font-weight:600}
 .modal-price .note{color:var(--muted-2);font-weight:400;margin-left:10px;font-size:12.5px}
-.modal-price .note::before{content:"·";margin-right:7px}
+.modal-price .note::before{content:"·";margin:0 6px}
 .modal-buy{display:flex;gap:10px;margin:20px 0 6px;flex-wrap:wrap}
 .modal-buy .buy{flex:1 1 140px;padding:12px 10px;font-size:13px}
 .modal-content{margin-top:26px;padding-top:26px;border-top:1px solid var(--line)}
@@ -418,8 +418,8 @@ body.modal-open{overflow:hidden}
   .hero-facts strong{font-size:16px}
   .hero-facts span{font-size:11px}
   .hero-art{min-height:340px;height:88vw;max-height:460px}
-  .art-cover-front{width:52%}
-  .art-cover-back{width:40%}
+  .art-cover-front{width:58%;transform:rotate(-4deg) translateX(-9%)}
+  .art-cover-back{width:44%;transform:rotate(7deg) translate(34%,6%)}
   .art-badge{width:74px;height:74px;font-size:9.5px;right:0;bottom:2%}
   .art-badge b{font-size:21px}
   .section{padding:72px 0}
