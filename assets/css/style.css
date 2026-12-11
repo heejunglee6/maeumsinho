@@ -418,8 +418,8 @@ body.modal-open{overflow:hidden}
   .hero-facts strong{font-size:16px}
   .hero-facts span{font-size:11px}
   .hero-art{min-height:340px;height:88vw;max-height:460px}
-  .art-cover-front{width:64%;transform:rotate(-4deg) translateX(-4%)}
-  .art-cover-back{width:46%;transform:rotate(7deg) translate(40%,6%)}
+  .art-cover-front{width:62%;transform:rotate(-4deg) translateX(-2%)}
+  .art-cover-back{width:42%;transform:rotate(7deg) translate(32%,6%)}
   .art-badge{width:74px;height:74px;font-size:9.5px;right:0;bottom:2%}
   .art-badge b{font-size:21px}
   .section{padding:72px 0}
