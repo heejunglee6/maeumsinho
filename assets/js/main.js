@@ -87,7 +87,7 @@
     mAuthor.textContent = authorEl ? authorEl.textContent.trim() + ' 지음' : '';
 
     mPrice.innerHTML = soon
-      ? '정가 7,000원 <span class="note">출간 준비 중 · 서점 검수 중</span>'
+      ? '정가 7,000원 <span class="note">출간 준비 중</span>'
       : '정가 7,000원 <span class="note">교보·예스24 쿠폰가 6,300원</span>';
 
     if (links[0]) mKyobo.href = links[0].href;
