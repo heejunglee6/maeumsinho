@@ -59,6 +59,7 @@
   var mPrice = document.getElementById('modal-price');
   var mKyobo = document.getElementById('modal-kyobo');
   var mYes24 = document.getElementById('modal-yes24');
+  var mSoon = document.getElementById('modal-soon');
   var mContent = document.getElementById('modal-content');
   var closeBtn = modal.querySelector('.modal-close');
   var card = modal.querySelector('.modal-card');
@@ -72,6 +73,7 @@
     var data = book.querySelector('.book-data');
     var cover = book.querySelector('.book-cover img');
     var links = book.querySelectorAll('.book-links a');
+    var soon = book.querySelector('.buy-soon');
     var kicker = book.querySelector('.book-kicker');
     var titleEl = book.querySelector('.book-title');
     var authorEl = book.querySelector('.book-author');
@@ -84,10 +86,15 @@
     mTitle.textContent = titleEl ? titleEl.textContent.trim() : '';
     mAuthor.textContent = authorEl ? authorEl.textContent.trim() + ' 지음' : '';
 
-    mPrice.innerHTML = '정가 7,000원 <span class="note">교보·예스24 쿠폰가 6,300원</span>';
+    mPrice.innerHTML = soon
+      ? '정가 7,000원 <span class="note">출간 준비 중 · 서점 검수 중</span>'
+      : '정가 7,000원 <span class="note">교보·예스24 쿠폰가 6,300원</span>';
 
     if (links[0]) mKyobo.href = links[0].href;
     if (links[1]) mYes24.href = links[1].href;
+    mKyobo.hidden = !links[0];
+    mYes24.hidden = !links[1];
+    if (mSoon) mSoon.hidden = !soon;
 
     mContent.innerHTML = data ? data.innerHTML : '';
 

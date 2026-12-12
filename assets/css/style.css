@@ -229,6 +229,11 @@ section[id]{scroll-margin-top:96px}
 .buy:hover{transform:translateY(-1px)}
 .buy-kyobo:hover{background:var(--forest);border-color:var(--forest);color:#FCF8EF}
 .buy-yes24:hover{background:var(--terra);border-color:var(--terra);color:#FFF7EE}
+.buy-soon{
+  flex:1 1 100%;cursor:default;font-weight:500;
+  border-style:dashed;border-color:rgba(30,58,50,.26);color:var(--muted-2);
+}
+.buy-soon:hover{transform:none;background:transparent;color:var(--muted-2)}
 .book-more{
   margin-top:14px;align-self:flex-start;font-size:12.5px;font-weight:500;color:var(--muted-2);
   display:inline-flex;align-items:center;gap:6px;padding:2px 0;
@@ -357,6 +362,12 @@ section[id]{scroll-margin-top:96px}
 .modal-price .note::before{content:"·";margin:0 6px}
 .modal-buy{display:flex;gap:10px;margin:20px 0 6px;flex-wrap:wrap}
 .modal-buy .buy{flex:1 1 140px;padding:12px 10px;font-size:13px}
+.modal-buy .buy[hidden]{display:none}
+.modal-soon{
+  flex:1 1 100%;padding:12px 10px;text-align:center;font-size:13px;color:var(--muted-2);
+  border:1px dashed rgba(30,58,50,.26);border-radius:8px;
+}
+.modal-soon[hidden]{display:none}
 .modal-content{margin-top:26px;padding-top:26px;border-top:1px solid var(--line)}
 .modal-content .d-sub{font-family:var(--serif);font-size:14.5px;color:var(--terra);margin-bottom:18px;line-height:1.6}
 .d-intro p{font-size:14.5px;line-height:1.9;color:#3F463F;margin-bottom:14px}
